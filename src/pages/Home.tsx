@@ -13,6 +13,7 @@ import Contact from '../sections/Contact';
 import Footer from '../sections/Footer';
 import RemoteConnectivity from '../sections/RemoteConnectivity';
 import BusinessContinuity from '../sections/BusinessContinuity';
+import InteractiveDemos from '../sections/InteractiveDemos';
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
       <Competencies />
       <Products />
       <Services />
+      <InteractiveDemos />
       <RemoteConnectivity />
       <BusinessContinuity />
       <Partners />

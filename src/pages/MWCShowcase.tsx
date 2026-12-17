@@ -7,7 +7,6 @@ import {
   Globe,
   ArrowRight,
   ArrowLeft,
-  ChevronRight,
   Mountain,
   Tractor,
   Hospital,
@@ -19,6 +18,8 @@ import {
   Volume2,
   VolumeX,
   Play,
+  BarChart2,
+  Grid
 } from 'lucide-react';
 import {
   RailwayScene,
@@ -247,6 +248,7 @@ const useCases = [
     desc: 'Nepal\'s recent disasters and ongoing landslides across the Himalayas, Tibet, and India prove one thing: when towers break, people need a way to communicate. With OffGrid and the Emergency Communications BoX, teams stay connected even when all infrastructure is destroyed. No network, no power, no problem.',
     image: '/mwc-disaster.jpg',
     videos: [
+      '/videos/Earthquake_destroying_mountain_v_1080p_20261003101255.mp4',
       '/videos/Rescue_teams_setting_up_communic._20261001173531.mp4',
       '/videos/Rescue_teams_setting_up_communic._20261001173529.mp4'
     ],
@@ -263,6 +265,12 @@ const useCases = [
     ],
     realWorld: 'In Nepal\'s recent disasters, broken cell towers left entire regions disconnected. With Tenbel OffGrid, rescue teams could still communicate peer-to-peer across 12–13 km using mesh relays — no cell network needed.',
     story: [
+      {
+        type: 'video',
+        media: '/videos/Earthquake_destroying_mountain_v_1080p_20261003101255.mp4',
+        title: 'The Crisis: Catastrophic Destruction',
+        text: 'When severe earthquakes or landslides hit remote mountainous regions, vital telecommunications towers are immediately destroyed, severing the region\'s only lifeline.',
+      },
       {
         type: 'video',
         media: '/videos/Rescue_teams_setting_up_communic._20261001173531.mp4',
@@ -284,6 +292,9 @@ const useCases = [
     desc: 'Hikers, trekkers, and wilderness explorers venture where no network reaches. OffGrid gives them peer-to-peer messaging via LoRa — just a smartphone and a compact node. Perfect for mountain trails, dense forests, and remote expeditions.',
     image: '/mwc-hiking.jpg',
     videos: [
+      '/videos/Lost_hiker_checking_smartphone_s_20261003141114.mp4',
+      '/videos/Cinematic_close-up_shot,_shallow_depth_20261003141017.mp4',
+      '/videos/Data_signal_connecting_rescue_cabin_20261003104830.mp4',
       '/videos/Hikers_connecting_via_mesh_network_20261001173508.mp4',
       '/videos/LoRa_devices_communicating_on_rocks_20261001173513.mp4'
     ],
@@ -302,14 +313,32 @@ const useCases = [
     story: [
       {
         type: 'video',
+        media: '/videos/Lost_hiker_checking_smartphone_s_20261003141114.mp4',
+        title: 'The Problem: Disconnected & Lost',
+        text: 'Hikers venture deep into mountains and forests where cell towers don\'t exist. A single wrong turn can become a crisis.',
+      },
+      {
+        type: 'video',
+        media: '/videos/Cinematic_close-up_shot,_shallow_depth_20261003141017.mp4',
+        title: 'The Solution: Deploying OffGrid',
+        text: 'When cell networks fail, the Tenbel OffGrid node instantly pairs with any smartphone, creating an independent communication lifeline right from your pocket.',
+      },
+      {
+        type: 'video',
+        media: '/videos/Data_signal_connecting_rescue_cabin_20261003104830.mp4',
+        title: 'The Capability: Massive 15km Range',
+        text: 'High-tech LoRa data signals shoot across vast valleys, penetrating deep forests to securely connect to distant rescue cabins up to 15km away.',
+      },
+      {
+        type: 'video',
         media: '/videos/Hikers_connecting_via_mesh_network_20261001173508.mp4',
-        title: 'The Problem: No Signal, No Safety',
-        text: 'Hikers venture deep into mountains and forests where cell towers don\'t exist. A single wrong turn or injury can become life-threatening without any way to call for help.',
+        title: 'The Impact: Safe Navigation',
+        text: 'With a reliable connection established, rescue teams can track exact GPS coordinates and communicate directly with lost individuals in real-time.',
       },
       {
         type: 'video',
         media: '/videos/LoRa_devices_communicating_on_rocks_20261001173513.mp4',
-        title: 'The Solution: Mesh-Connected Wilderness',
+        title: 'The Result: Mesh-Connected Wilderness',
         text: 'Tenbel OffGrid creates a peer-to-peer mesh network via LoRa — no SIM, no towers needed. Groups stay connected across valleys and peaks with SOS alerts and location sharing.',
       }
     ]
@@ -321,7 +350,9 @@ const useCases = [
     desc: 'Complete railway communication infrastructure powered by Tenbel. Antennas, routers, cables, satellite, CCTV, and Wi-Fi — all connected from a central router. Automatic collision prevention systems using real-time sensor data and AI monitoring.',
     image: '/mwc-railway.jpg',
     videos: [
-      '/videos/Train_moving_along_railway_tracks_20261001173524.mp4'
+      '/videos/Train_moving_along_railway_tracks_20261001173524.mp4',
+      '/videos/Digital_signal_stops_speeding_train_20261003141048.mp4',
+      '/videos/Data_flowing_through_city_infras._20261001173450.mp4'
     ],
     icon: Train,
     color: '#a855f7',
@@ -341,6 +372,12 @@ const useCases = [
         media: '/videos/Train_moving_along_railway_tracks_20261001173524.mp4',
         title: 'The Problem: Blind Tracks, Fatal Collisions',
         text: 'Railway networks span thousands of kilometres with limited visibility. Without real-time communication between trains and control centres, collisions and delays cost lives and billions.',
+      },
+      {
+        type: 'video',
+        media: '/videos/Digital_signal_stops_speeding_train_20261003141048.mp4',
+        title: 'The Intervention: Instant Network AI',
+        text: 'When danger is detected, high-speed digital signals beam from trackside towers directly to the trains, triggering automatic emergency braking systems instantly to avert disaster.',
       },
       {
         type: 'video',
@@ -431,6 +468,7 @@ const useCases = [
     desc: 'Remote island hospitals where doctors diagnose patients remotely with help from junior staff. If the network disconnects, the system automatically restores connectivity. Resorts, hospitals, remote warehouses — leak-proof, resilient connectivity.',
     image: '/mwc-remote.jpg',
     videos: [
+      '/videos/Nurse_experiencing_video_call_fa_20261003135109.mp4',
       '/videos/Hospital_switches_to_backup_conn._20261001173501.mp4',
       '/videos/Doctor_performing_remote_medical._1080p_20261001173444.mp4'
     ],
@@ -447,6 +485,12 @@ const useCases = [
     ],
     realWorld: 'On a remote island, a doctor diagnoses patients via telemedicine with junior nurses on-site. When the satellite link drops, Tenbel\'s failover system automatically switches to cellular backup — zero downtime.',
     story: [
+      {
+        type: 'video',
+        media: '/videos/Nurse_experiencing_video_call_fa_20261003135109.mp4',
+        title: 'The Crisis: Connection Lost',
+        text: 'During a vital telemedicine video call, a violent storm strikes. The hospital\'s main internet line drops, and the call instantly freezes, leaving the patient stranded without medical guidance.',
+      },
       {
         type: 'video',
         media: '/videos/Hospital_switches_to_backup_conn._20261001173501.mp4',
@@ -543,32 +587,6 @@ function ParticleBackground() {
   }, []);
 
   return <canvas ref={canvasRef} className="absolute inset-0 z-0" />;
-}
-
-/* ─── ANIMATED COUNTER ───────────────────────────────────────────── */
-
-function AnimatedCounter({ value, suffix = '' }: { value: number; suffix?: string }) {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-
-  useEffect(() => {
-    let start = 0;
-    const end = value;
-    const duration = 2000;
-    const startTime = Date.now();
-
-    const tick = () => {
-      const elapsed = Date.now() - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
-      start = Math.floor(eased * end);
-      setCount(start);
-      if (progress < 1) requestAnimationFrame(tick);
-    };
-    tick();
-  }, [value]);
-
-  return <span ref={ref}>{count}{suffix}</span>;
 }
 
 /* ─── MAIN COMPONENT ──────────────────────────────────────────────── */
@@ -695,14 +713,26 @@ export default function MWCShowcase() {
 /* ─── INTRO SCREEN ──────────────────────────────────────────────────── */
 
 const heroVideos = [
-  '/videos/Data_flowing_through_city_infras._20261001173450.mp4',
-  '/videos/Train_moving_along_railway_tracks_20261001173524.mp4',
-  '/videos/Smart_factory_production_line_in._20261001173455.mp4',
-  '/videos/Autonomous_harvester_in_wheat_field_20261001173521.mp4',
-  '/videos/Rescue_teams_setting_up_communic._20261001173529.mp4',
-  '/videos/Hikers_connecting_via_mesh_network_20261001173508.mp4',
-  '/videos/Hospital_switches_to_backup_conn._20261001173501.mp4',
-  '/videos/Tenbel_logo_materializes_on_network_20261001173455.mp4',
+  {
+    src: '/videos/LoRa_devices_communicating_on_rocks_20261001173513.mp4',
+    title: 'REMOTE CONNECTIVITY'
+  },
+  {
+    src: '/videos/Train_moving_along_railway_tracks_20261001173524.mp4',
+    title: 'RAILWAY INFRASTRUCTURE'
+  },
+  {
+    src: '/videos/Smart_factory_production_line_in._20261001173455.mp4',
+    title: 'INDUSTRIAL IOT'
+  },
+  {
+    src: '/videos/Autonomous_harvester_in_wheat_field_20261001173521.mp4',
+    title: 'REMOTE ENVIRONMENTS'
+  },
+  {
+    src: '/videos/Rescue_teams_setting_up_communic._20261001173529.mp4',
+    title: 'DISASTER RESPONSE'
+  },
 ];
 
 function IntroScreen({ step, onSkip, onEnter, onSelectProduct, onSelectUseCase }: { step: number; onSkip: () => void; onEnter: () => void; onSelectProduct: (i: number) => void; onSelectUseCase: (i: number) => void }) {
@@ -728,112 +758,125 @@ function IntroScreen({ step, onSkip, onEnter, onSelectProduct, onSelectUseCase }
     >
       <div className="mwc-hero-wrapper">
         <div className="mwc-hero-video-container">
-          {heroVideos.map((src, i) => (
+          {heroVideos.map((video, i) => (
             <video
-              key={src}
+              key={video.src}
               className={`mwc-hero-video ${i === activeVideo ? 'mwc-hero-video--active' : ''}`}
               autoPlay
               loop
               muted
               playsInline
             >
-              <source src={src} type="video/mp4" />
+              <source src={video.src} type="video/mp4" />
             </video>
           ))}
-          <div className="mwc-hero-overlay-1" />
-          <div className="mwc-hero-overlay-2" />
-          <div className="mwc-hero-overlay-3" />
+          <div className="mwc-hero-overlay" />
         </div>
         
-        <ParticleBackground />
+        <div className="mwc-hero-top-nav">
+          <motion.img 
+            initial={{ opacity: 0 }}
+            animate={step >= 0 ? { opacity: 1 } : {}}
+            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            src="/logo-new.png" 
+            alt="Tenbel" 
+            className="mwc-hero-logo" 
+          />
+          <button onClick={onSkip} className="mwc-hero-skip" aria-label="Skip Intro">
+            Skip Intro &rarr;
+          </button>
+        </div>
 
-        <div className="mwc-hero-content-wrapper">
-          <div className="mwc-hero-top">
-            <motion.img 
-              initial={{ opacity: 0, y: -20 }}
+        <div className="mwc-hero-content-area">
+          <div className="mwc-hero-main-content">
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
               animate={step >= 0 ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-              src="/logo-new.png" 
-              alt="Tenbel" 
-              className="mwc-hero-logo" 
-            />
-            <button onClick={onSkip} className="mwc-hero-skip">
-              Skip Intro <ArrowRight size={14} style={{ marginLeft: 6 }} />
-            </button>
-          </div>
-
-          <div className="mwc-hero-center">
+              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
+              className="mwc-hero-eyebrow-wrapper"
+            >
+              <span className="mwc-hero-eyebrow">MISSION-READY CONNECTIVITY</span>
+              <span className="mwc-hero-eyebrow-line"></span>
+            </motion.div>
+            
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeVideo}
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-                className="mwc-hero-text-group"
+                initial={{ opacity: 0, x: -10 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               >
-                <div className="mwc-hero-eyebrow">CONNECTING POSSIBILITIES</div>
                 <h1 className="mwc-hero-headline">
-                  Empowering a Sustainably<br/>
-                  <span className="mwc-hero-highlight">Connected</span> Future
+                  Connectivity<br/>
+                  for a More<br/>
+                  <span className="mwc-hero-highlight">Resilient</span> World
                 </h1>
                 <p className="mwc-hero-description">Off-Grid Connectivity &bull; Mesh Networks &bull; IoT Solutions</p>
               </motion.div>
             </AnimatePresence>
 
-            <motion.div
-              initial={{ opacity: 0, y: 15 }}
-              animate={step >= 0 ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="mwc-hero-stats-panel"
-            >
-              <div className="mwc-hero-stat">
-                <div className="mwc-hero-stat-val">5</div>
-                <div className="mwc-hero-stat-lbl">PRODUCT LINES</div>
-              </div>
-              <div className="mwc-hero-stat-div" />
-              <div className="mwc-hero-stat">
-                <div className="mwc-hero-stat-val">6</div>
-                <div className="mwc-hero-stat-lbl">USE CASES</div>
-              </div>
-              <div className="mwc-hero-stat-div" />
-              <div className="mwc-hero-stat">
-                <div className="mwc-hero-stat-val">13 km</div>
-                <div className="mwc-hero-stat-lbl">MESH RANGE</div>
-              </div>
-              <div className="mwc-hero-stat-div" />
-              <div className="mwc-hero-stat">
-                <div className="mwc-hero-stat-val">IP67</div>
-                <div className="mwc-hero-stat-lbl">RATED</div>
-              </div>
-            </motion.div>
-
             <motion.button
               initial={{ opacity: 0, y: 15 }}
               animate={step >= 0 ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
               onClick={onEnter}
               className="mwc-hero-cta"
+              aria-label="Enter Showcase"
             >
-              Enter Showcase <ArrowRight size={18} className="mwc-hero-cta-arrow" />
+              ENTER SHOWCASE &rarr;
             </motion.button>
+            
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={step >= 0 ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+              className="mwc-hero-stats-row"
+            >
+              <div className="mwc-hero-stat">
+                <span className="mwc-hero-stat-val">5</span>
+                <span className="mwc-hero-stat-lbl">PRODUCT LINES</span>
+              </div>
+              <div className="mwc-hero-stat-div" />
+              <div className="mwc-hero-stat">
+                <span className="mwc-hero-stat-val">6</span>
+                <span className="mwc-hero-stat-lbl">USE CASES</span>
+              </div>
+              <div className="mwc-hero-stat-div" />
+              <div className="mwc-hero-stat">
+                <span className="mwc-hero-stat-val">13 km</span>
+                <span className="mwc-hero-stat-lbl">MESH RANGE</span>
+              </div>
+              <div className="mwc-hero-stat-div" />
+              <div className="mwc-hero-stat">
+                <span className="mwc-hero-stat-val">IP67</span>
+                <span className="mwc-hero-stat-lbl">RATED</span>
+              </div>
+            </motion.div>
           </div>
 
-          <div className="mwc-hero-bottom">
-            <div className="mwc-hero-indicator">
-              <span className="mwc-hero-indicator-text">
-                {String(activeVideo + 1).padStart(2, '0')} / {String(heroVideos.length).padStart(2, '0')}
-              </span>
-              <span className="mwc-hero-indicator-line" />
-              <div className="mwc-hero-dots-container">
-                {heroVideos.map((_, i) => (
-                  <button
-                    key={i}
-                    className={`mwc-hero-dot-new ${i === activeVideo ? 'active' : ''}`}
-                    onClick={() => setActiveVideo(i)}
-                  />
-                ))}
-              </div>
+          <div className="mwc-hero-side-nav">
+            <div className="mwc-hero-slide-indicators">
+              {heroVideos.map((_, i) => (
+                <div key={i} className={`mwc-hero-indicator-item ${i === activeVideo ? 'active' : ''}`}>
+                  <span className="mwc-hero-indicator-num">{(i + 1).toString().padStart(2, '0')}</span>
+                  {i === activeVideo && <span className="mwc-hero-indicator-line-active" />}
+                </div>
+              ))}
             </div>
+            
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeVideo}
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+                className="mwc-hero-slide-metadata"
+              >
+                <div className="mwc-hero-meta-num">{(activeVideo + 1).toString().padStart(2, '0')}</div>
+                <div className="mwc-hero-meta-title">{heroVideos[activeVideo].title}</div>
+                <div className="mwc-hero-meta-line"></div>
+              </motion.div>
+            </AnimatePresence>
           </div>
         </div>
       </div>
@@ -858,10 +901,6 @@ function IntroScreen({ step, onSkip, onEnter, onSelectProduct, onSelectUseCase }
               </div>
               <div className="mwc-slider-header-right">
                 <p>Rugged, reliable and easy-to-deploy solutions designed to keep people, devices and operations connected &mdash; anywhere, anytime.</p>
-                <div className="mwc-slider-nav">
-                  <button className="mwc-slider-nav-btn"><ArrowLeft size={16} /></button>
-                  <button className="mwc-slider-nav-btn"><ArrowRight size={16} /></button>
-                </div>
               </div>
             </div>
 
@@ -903,15 +942,6 @@ function IntroScreen({ step, onSkip, onEnter, onSelectProduct, onSelectUseCase }
                 })}
               </div>
             </div>
-            <div className="mwc-slider-progress-wrap">
-              <div className="mwc-slider-progress-bar">
-                <div className="mwc-slider-progress-fill" style={{ background: '#06b6d4' }} />
-              </div>
-              <div className="mwc-slider-progress-info">
-                <span className="mwc-slider-auto-label">Auto sliding <ArrowRight size={12} style={{ display: 'inline-flex', verticalAlign: 'middle', marginLeft: 4 }} /></span>
-                <span className="mwc-slider-count">01 / 05</span>
-              </div>
-            </div>
           </div>
 
           {/* Use Cases Slider */}
@@ -927,10 +957,6 @@ function IntroScreen({ step, onSkip, onEnter, onSelectProduct, onSelectUseCase }
               </div>
               <div className="mwc-slider-header-right">
                 <p>From mountains and rural communities to critical infrastructure and industrial operations, our solutions power connectivity where it matters most.</p>
-                <div className="mwc-slider-nav">
-                  <button className="mwc-slider-nav-btn"><ArrowLeft size={16} /></button>
-                  <button className="mwc-slider-nav-btn"><ArrowRight size={16} /></button>
-                </div>
               </div>
             </div>
 
@@ -971,15 +997,6 @@ function IntroScreen({ step, onSkip, onEnter, onSelectProduct, onSelectUseCase }
                     </div>
                   );
                 })}
-              </div>
-            </div>
-            <div className="mwc-slider-progress-wrap">
-              <div className="mwc-slider-progress-bar">
-                <div className="mwc-slider-progress-fill" style={{ background: '#E8307A' }} />
-              </div>
-              <div className="mwc-slider-progress-info">
-                <span className="mwc-slider-auto-label"><ArrowLeft size={12} style={{ display: 'inline-flex', verticalAlign: 'middle', marginRight: 4 }} /> Auto sliding</span>
-                <span className="mwc-slider-count">01 / 06</span>
               </div>
             </div>
           </div>
@@ -1149,7 +1166,6 @@ function ProductsOverview({ onBack, onSelect, onNavigateToUseCases }: { onBack: 
       <div className="mwc-portfolio-bg">
         <div className="mwc-portfolio-bg-image" style={{ backgroundImage: 'url(/mwc-home-bg.jpg)' }} />
         <div className="mwc-portfolio-bg-overlay" />
-        <ParticleBackground />
       </div>
 
       <div className="mwc-portfolio-header">
@@ -1170,16 +1186,26 @@ function ProductsOverview({ onBack, onSelect, onNavigateToUseCases }: { onBack: 
           className="mwc-portfolio-intro"
         >
           <div className="mwc-portfolio-eyebrow">
-            PRODUCT PORTFOLIO
+            PRODUCT PORTFOLIO <span className="mwc-portfolio-eyebrow-line"></span>
           </div>
           <h2 className="mwc-portfolio-title">
-            Our <span className="mwc-portfolio-title-highlight">Product Lines</span>
+            Our <span className="mwc-portfolio-title-highlight">Product</span> Lines
           </h2>
           <p className="mwc-portfolio-subtitle">
-            Rugged, reliable and easy-to-deploy solutions designed to keep people, devices and operations connected — anywhere, anytime.
+            Rugged, reliable and easy-to-deploy connectivity solutions designed<br/>to keep people, devices and operations connected &mdash; anywhere, anytime.
           </p>
           <div className="mwc-portfolio-metadata">
-            05 PRODUCT LINES <span className="mwc-portfolio-sep">|</span> MISSION-READY <span className="mwc-portfolio-sep">|</span> CONNECTED ANYWHERE
+            <div className="mwc-portfolio-metadata-item">
+              <span className="mwc-portfolio-metadata-icon"><Layers size={16} /></span> 5 PRODUCT LINES
+            </div>
+            <div className="mwc-portfolio-sep"></div>
+            <div className="mwc-portfolio-metadata-item">
+              <span className="mwc-portfolio-metadata-icon"><Shield size={16} /></span> MISSION-READY
+            </div>
+            <div className="mwc-portfolio-sep"></div>
+            <div className="mwc-portfolio-metadata-item">
+              <span className="mwc-portfolio-metadata-icon"><Globe size={16} /></span> DEPLOYED WORLDWIDE
+            </div>
           </div>
         </motion.div>
 
@@ -1203,10 +1229,10 @@ function ProductsOverview({ onBack, onSelect, onNavigateToUseCases }: { onBack: 
                 </div>
                 
                 <div className="mwc-portfolio-card-body">
+                  <div className="mwc-portfolio-card-icon" style={{ background: '#0b121e', borderColor: `${p.color}40`, color: p.color }}>
+                    <Icon size={22} strokeWidth={1.5} />
+                  </div>
                   <div className="mwc-portfolio-card-header">
-                    <div className="mwc-portfolio-card-icon" style={{ background: `${p.color}25`, borderColor: `${p.color}50`, color: p.color }}>
-                      <Icon size={24} />
-                    </div>
                     <h3>{p.title}</h3>
                     <p>{p.tagline}</p>
                   </div>
@@ -1268,7 +1294,6 @@ function UseCasesOverview({ onBack, onSelect, onNavigateToProducts }: { onBack: 
       <div className="mwc-portfolio-bg">
         <div className="mwc-portfolio-bg-image" style={{ backgroundImage: 'url(/mwc-home-bg.jpg)' }} />
         <div className="mwc-portfolio-bg-overlay mwc-portfolio-bg-overlay--alt" />
-        <ParticleBackground />
       </div>
 
       <div className="mwc-portfolio-header">
@@ -1289,16 +1314,26 @@ function UseCasesOverview({ onBack, onSelect, onNavigateToProducts }: { onBack: 
           className="mwc-portfolio-intro"
         >
           <div className="mwc-portfolio-eyebrow mwc-portfolio-eyebrow--alt">
-            REAL-WORLD APPLICATIONS
+            REAL-WORLD APPLICATIONS <span className="mwc-portfolio-eyebrow-line"></span>
           </div>
           <h2 className="mwc-portfolio-title">
             Use <span className="mwc-portfolio-title-highlight mwc-portfolio-title-highlight--alt">Cases</span>
           </h2>
           <p className="mwc-portfolio-subtitle">
-            See how TENBEL products transform industries and communities with reliable connectivity where it matters most.
+            See how TENBEL products transform industries and communities<br/>with reliable connectivity where it matters most.
           </p>
           <div className="mwc-portfolio-metadata">
-            06 APPLICATION AREAS <span className="mwc-portfolio-sep">|</span> REMOTE + CRITICAL <span className="mwc-portfolio-sep">|</span> ALWAYS CONNECTED
+            <div className="mwc-portfolio-metadata-item">
+              <span className="mwc-portfolio-metadata-icon"><Grid size={16} /></span> 6 APPLICATION AREAS
+            </div>
+            <div className="mwc-portfolio-sep"></div>
+            <div className="mwc-portfolio-metadata-item">
+              <span className="mwc-portfolio-metadata-icon"><BarChart2 size={16} /></span> REAL-WORLD IMPACT
+            </div>
+            <div className="mwc-portfolio-sep"></div>
+            <div className="mwc-portfolio-metadata-item">
+              <span className="mwc-portfolio-metadata-icon"><Globe size={16} /></span> TRUSTED GLOBALLY
+            </div>
           </div>
         </motion.div>
 
@@ -1323,13 +1358,12 @@ function UseCasesOverview({ onBack, onSelect, onNavigateToProducts }: { onBack: 
                 <div className="mwc-portfolio-card-img" style={{ backgroundImage: `url(${uc.image})` }}>
                   <div className="mwc-portfolio-card-gradient" />
                   <span className="mwc-portfolio-card-num">0{i + 1} / 06</span>
-                  
-                  <div className="mwc-portfolio-card-badge" style={{ background: `${uc.color}30`, borderColor: `${uc.color}50`, color: uc.color }}>
-                    <Icon size={14} /> {uc.title.toUpperCase()}
-                  </div>
                 </div>
                 
                 <div className="mwc-portfolio-card-body">
+                  <div className="mwc-portfolio-card-icon" style={{ background: '#0b121e', borderColor: `${uc.color}40`, color: uc.color }}>
+                    <Icon size={22} strokeWidth={1.5} />
+                  </div>
                   <div className="mwc-portfolio-card-header">
                     <h3>{uc.title}</h3>
                     <p>{uc.tagline}</p>
@@ -1342,9 +1376,9 @@ function UseCasesOverview({ onBack, onSelect, onNavigateToProducts }: { onBack: 
                   </div>
 
                   <div className="mwc-portfolio-card-footer">
-                    <div className="mwc-portfolio-card-arrow-btn" style={{ borderColor: `${uc.color}50`, color: uc.color }}>
-                      <ArrowRight size={16} />
-                    </div>
+                    <span className="mwc-portfolio-card-cta" style={{ color: uc.color }}>
+                      Explore <ArrowRight size={16} className="mwc-portfolio-card-arrow" />
+                    </span>
                   </div>
                 </div>
               </motion.button>
@@ -1766,12 +1800,12 @@ function UseCaseDetail({ useCase, index, total, onBack, onNext, onPrev }: UseCas
                 </>
               ) : (
                 <div className="mwc-story-animation-wrap">
-                  {useCase.story[storyStep].component === 'disaster' && <DisasterScene />}
-                  {useCase.story[storyStep].component === 'railway' && <RailwayScene />}
-                  {useCase.story[storyStep].component === 'agriculture' && <AgricultureScene />}
-                  {useCase.story[storyStep].component === 'remote-connectivity' && <RemoteConnectivityScene />}
-                  {useCase.story[storyStep].component === 'factory' && <FactoryScene />}
-                  {useCase.story[storyStep].component === 'hiking' && <HikingScene />}
+                  {(useCase.story[storyStep] as any).component === 'disaster' && <DisasterScene />}
+                  {(useCase.story[storyStep] as any).component === 'railway' && <RailwayScene />}
+                  {(useCase.story[storyStep] as any).component === 'agriculture' && <AgricultureScene />}
+                  {(useCase.story[storyStep] as any).component === 'remote-connectivity' && <RemoteConnectivityScene />}
+                  {(useCase.story[storyStep] as any).component === 'factory' && <FactoryScene />}
+                  {(useCase.story[storyStep] as any).component === 'hiking' && <HikingScene />}
                 </div>
               )}
             </motion.div>
@@ -2027,22 +2061,20 @@ ${globalAnimStyles}
   z-index: 0;
 }
 
-/* ── Hero Showcase Experience ─────────────────────────── */
+/* ── Hero Cinematic Experience ─────────────────────────── */
 .mwc-hero-wrapper {
   position: relative;
   width: 100%;
   height: 100svh;
   min-height: 680px;
-  max-height: none;
-  display: flex;
-  flex-direction: column;
+  overflow: hidden;
+  background: #030812;
 }
 
 .mwc-hero-video-container {
   position: absolute;
   inset: 0;
-  z-index: 0;
-  overflow: hidden;
+  z-index: 1;
 }
 
 .mwc-hero-video {
@@ -2060,259 +2092,302 @@ ${globalAnimStyles}
   opacity: 1;
 }
 
-.mwc-hero-overlay-1 {
+.mwc-hero-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(3, 8, 25, 0.25);
-  z-index: 1;
-}
-
-.mwc-hero-overlay-2 {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at center, transparent 0%, rgba(5, 11, 28, 0.25) 100%);
+  background: 
+    linear-gradient(90deg, rgba(3,8,18,0.72) 0%, rgba(3,8,18,0.28) 40%, rgba(3,8,18,0.10) 100%),
+    linear-gradient(0deg, rgba(3,8,18,0.78) 0%, transparent 35%),
+    rgba(3,8,18,0.25);
   z-index: 2;
 }
 
-.mwc-hero-overlay-3 {
+.mwc-hero-top-nav {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, rgba(3,8,25,0.15) 0%, rgba(3,8,25,0.10) 45%, rgba(3,8,25,0.60) 100%);
-  z-index: 3;
-}
-
-.mwc-hero-content-wrapper {
-  position: relative;
-  z-index: 10;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 42px 32px 32px 32px;
-}
-
-.mwc-hero-top {
+  top: 40px;
+  left: 0;
+  right: 0;
   display: flex;
   justify-content: center;
-  position: relative;
-  width: 100%;
+  z-index: 10;
+  padding: 0 32px;
 }
 
 .mwc-hero-logo {
-  height: auto;
   width: 130px;
+  height: auto;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
 }
 
 .mwc-hero-skip {
   position: absolute;
-  top: -14px;
-  right: 0;
+  top: -8px;
+  right: 32px;
   display: flex;
   align-items: center;
-  background: rgba(8, 18, 40, 0.4);
-  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(5,10,20,0.45);
+  border: 1px solid rgba(255,255,255,0.18);
   border-radius: 999px;
-  color: #F7F9FF;
+  color: rgba(255,255,255,0.85);
   font-size: 13px;
   font-weight: 500;
-  padding: 8px 16px;
+  padding: 10px 20px;
   cursor: pointer;
-  backdrop-filter: blur(8px);
-  transition: all 0.25s ease;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
 }
 
 .mwc-hero-skip:hover {
   background: rgba(255,255,255,0.1);
-  border-color: rgba(255,255,255,0.3);
+  border-color: rgba(255,255,255,0.35);
+  color: #fff;
 }
 
-.mwc-hero-center {
+.mwc-hero-skip:hover {
+  padding-right: 16px;
+  padding-left: 24px;
+}
+
+.mwc-hero-content-area {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none; /* Let clicks pass to video if needed, though mostly UI is above */
+}
+
+.mwc-hero-main-content {
+  position: absolute;
+  left: 8vw;
+  top: 50%;
+  transform: translateY(-45%);
+  max-width: 620px;
+  pointer-events: auto;
+}
+
+.mwc-hero-eyebrow-wrapper {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  text-align: center;
-  margin-top: -4vh;
-}
-
-.mwc-hero-eyebrow {
-  color: #19C6C8;
-  font-size: 12px;
-  letter-spacing: 5px;
-  text-transform: uppercase;
-  font-weight: 600;
+  gap: 16px;
   margin-bottom: 24px;
 }
 
+.mwc-hero-eyebrow {
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  color: rgba(220,235,250,0.75);
+  text-transform: uppercase;
+}
+
+.mwc-hero-eyebrow-line {
+  width: 40px;
+  height: 1px;
+  background: #27B7F5;
+}
+
 .mwc-hero-headline {
-  color: #F7F9FF;
-  font-size: clamp(40px, 5.5vw, 72px);
+  font-size: clamp(40px, 4.5vw, 64px);
   font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -1.5px;
-  margin: 0 0 20px 0;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: #fff;
+  margin: 0 0 24px 0;
 }
 
 .mwc-hero-highlight {
-  background: linear-gradient(90deg, #19D3FF, #7A4DFF, #FF19D4);
+  background: linear-gradient(90deg, #27B7F5, #4A8DFF);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .mwc-hero-description {
-  color: rgba(255, 255, 255, 0.78);
-  font-size: clamp(16px, 1.5vw, 19px);
-  font-weight: 400;
-  letter-spacing: 0.5px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(240,245,252,0.78);
+  max-width: 560px;
   margin: 0 0 40px 0;
-}
-
-.mwc-hero-stats-panel {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  max-width: 620px;
-  height: 115px;
-  background: rgba(8, 18, 40, 0.68);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255,255,255,0.14);
-  border-radius: 24px;
-  box-shadow: 0 20px 80px rgba(0,0,0,0.35);
-  padding: 0 40px;
-  margin-bottom: 40px;
-}
-
-.mwc-hero-stat {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-}
-
-.mwc-hero-stat-val {
-  color: #fff;
-  font-size: 28px;
-  font-weight: 700;
-}
-
-.mwc-hero-stat-lbl {
-  color: #94a3b8;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  white-space: nowrap;
-}
-
-.mwc-hero-stat-div {
-  width: 1px;
-  height: 40px;
-  background: rgba(255,255,255,0.1);
 }
 
 .mwc-hero-cta {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  width: 290px;
-  height: 64px;
-  background: linear-gradient(100deg, #18C9D4, #11A9D8);
+  width: 260px;
+  height: 60px;
+  background: #F4F7FA;
+  color: #07111F;
   border: none;
   border-radius: 999px;
-  color: #fff;
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 700;
+  letter-spacing: 1px;
   cursor: pointer;
-  box-shadow: 0 12px 40px rgba(20, 210, 220, 0.28);
   transition: all 0.3s ease;
+  margin-bottom: 60px;
 }
 
 .mwc-hero-cta:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 45px rgba(20, 210, 220, 0.4);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  background: #ffffff;
 }
 
-.mwc-hero-cta:hover .mwc-hero-cta-arrow {
-  transform: translateX(4px);
-}
-
-.mwc-hero-cta-arrow {
-  transition: transform 0.3s ease;
-}
-
-.mwc-hero-bottom {
-  display: flex;
-  justify-content: center;
-}
-
-.mwc-hero-indicator {
+.mwc-hero-stats-row {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 24px;
 }
 
-.mwc-hero-indicator-text {
-  color: rgba(255,255,255,0.8);
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 1px;
-}
-
-.mwc-hero-indicator-line {
-  width: 40px;
-  height: 1px;
-  background: rgba(255,255,255,0.3);
-}
-
-.mwc-hero-dots-container {
+.mwc-hero-stat {
   display: flex;
-  gap: 10px;
+  flex-direction: column;
+  gap: 4px;
 }
 
-.mwc-hero-dot-new {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  border: 1px solid transparent;
-  background: rgba(255,255,255,0.3);
-  cursor: pointer;
-  transition: all 0.3s ease;
-  padding: 0;
+.mwc-hero-stat-val {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
 }
 
-.mwc-hero-dot-new.active {
-  background: #19D3FF;
-  box-shadow: 0 0 10px rgba(25, 211, 255, 0.5);
+.mwc-hero-stat-lbl {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.mwc-hero-stat-div {
+  width: 1px;
+  height: 36px;
+  background: rgba(255,255,255,0.15);
+}
+
+.mwc-hero-side-nav {
+  position: absolute;
+  right: 4vw;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 40px;
+  pointer-events: auto;
+}
+
+.mwc-hero-slide-indicators {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-end;
+}
+
+.mwc-hero-indicator-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255,255,255,0.35);
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.4s ease;
+}
+
+.mwc-hero-indicator-item.active {
+  color: #fff;
+}
+
+.mwc-hero-indicator-line-active {
+  width: 32px;
+  height: 2px;
+  background: #27B7F5;
+  border-radius: 2px;
+}
+
+.mwc-hero-slide-metadata {
+  position: absolute;
+  bottom: -120px;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  gap: 6px;
+}
+
+.mwc-hero-meta-num {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  font-weight: 600;
+}
+
+.mwc-hero-meta-title {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.mwc-hero-meta-line {
+  width: 100%;
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin-top: 4px;
+}
+
+@media (max-width: 1024px) {
+  .mwc-hero-main-content {
+    left: 6vw;
+  }
 }
 
 @media (max-width: 768px) {
-  .mwc-hero-content-wrapper {
-    padding: 20px 16px;
+  .mwc-hero-top-nav {
+    top: 24px;
+    padding: 0 20px;
   }
-  .mwc-hero-top {
-    justify-content: center;
+  .mwc-hero-logo {
+    width: 110px;
   }
   .mwc-hero-skip {
+    right: 20px;
+    padding: 8px 16px;
+    font-size: 11px;
     top: -4px;
-    right: 0;
   }
-  .mwc-hero-stats-panel {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
-    height: auto;
-    gap: 20px;
-    padding: 24px;
-    border-radius: 20px;
+  .mwc-hero-main-content {
+    left: 24px;
+    right: 24px;
+    max-width: none;
+    transform: translateY(-40%);
   }
-  .mwc-hero-stat-div {
-    display: none;
+  .mwc-hero-headline {
+    font-size: 40px;
+    letter-spacing: -1px;
+  }
+  .mwc-hero-description {
+    font-size: 15px;
+    margin-bottom: 32px;
   }
   .mwc-hero-cta {
     width: 100%;
     max-width: 300px;
+    margin-bottom: 40px;
+  }
+  .mwc-hero-stats-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px 10px;
+  }
+  .mwc-hero-stat-div {
+    display: none;
+  }
+  .mwc-hero-side-nav {
+    display: none; /* Hide side nav on mobile for cleaner look */
   }
 }
 
@@ -3292,23 +3367,18 @@ ${globalAnimStyles}
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
-  opacity: 0.12;
-  filter: saturate(0.8) contrast(1.1);
+  background-position: center top;
+  opacity: 1;
 }
 
 .mwc-portfolio-bg-overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 50% 0%, rgba(20, 184, 166, 0.05), transparent 40%),
-              radial-gradient(circle at 100% 50%, rgba(122, 77, 255, 0.05), transparent 50%),
-              linear-gradient(to bottom, transparent 30%, #030816 80%, #030816 100%);
+  background: linear-gradient(to bottom, transparent 10%, rgba(3, 8, 20, 0.95) 70%, #030814 100%);
 }
 
 .mwc-portfolio-bg-overlay--alt {
-  background: radial-gradient(circle at 50% 0%, rgba(255, 25, 212, 0.05), transparent 40%),
-              radial-gradient(circle at 100% 50%, rgba(25, 198, 200, 0.05), transparent 50%),
-              linear-gradient(to bottom, transparent 30%, #030816 80%, #030816 100%);
+  background: linear-gradient(to bottom, transparent 10%, rgba(3, 8, 20, 0.95) 70%, #030814 100%);
 }
 
 .mwc-portfolio-header {
@@ -3318,11 +3388,13 @@ ${globalAnimStyles}
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 80px;
+  height: 100px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
   padding: 0 40px;
-  background: rgba(3, 8, 20, 0.72);
-  backdrop-filter: blur(18px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: transparent;
+  border-bottom: none;
 }
 
 .mwc-portfolio-btn {
@@ -3365,7 +3437,7 @@ ${globalAnimStyles}
 }
 
 .mwc-portfolio-logo {
-  height: 34px;
+  height: 80px;
 }
 
 .mwc-portfolio-content {
@@ -3380,23 +3452,25 @@ ${globalAnimStyles}
 }
 
 .mwc-portfolio-intro {
-  text-align: center;
-  margin-bottom: 60px;
+  text-align: left;
+  margin-bottom: 40px;
 }
 
 .mwc-portfolio-eyebrow {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 16px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 4px;
-  color: #19D3FF;
+  justify-content: flex-start;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #94a3b8;
   margin-bottom: 16px;
 }
-.mwc-portfolio-eyebrow--alt {
-  color: #FF19D4;
+.mwc-portfolio-eyebrow-line {
+  width: 24px;
+  height: 2px;
+  background: #06b6d4;
 }
 
 .mwc-portfolio-title {
@@ -3409,43 +3483,52 @@ ${globalAnimStyles}
 }
 
 .mwc-portfolio-title-highlight {
-  background: linear-gradient(90deg, #19D3FF, #7A4DFF, #FF19D4);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #06b6d4;
 }
 .mwc-portfolio-title-highlight--alt {
-  background: linear-gradient(90deg, #FF19D4, #7A4DFF, #19D3FF);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #06b6d4;
 }
 
 .mwc-portfolio-subtitle {
   font-size: clamp(15px, 1.5vw, 18px);
   color: rgba(220, 230, 245, 0.7);
-  max-width: 700px;
-  margin: 0 auto 30px;
+  max-width: 600px;
+  margin: 0 0 30px 0;
   line-height: 1.6;
 }
 
 .mwc-portfolio-metadata {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 12px;
+  justify-content: flex-start;
+  gap: 24px;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 2px;
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.mwc-portfolio-metadata-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mwc-portfolio-metadata-icon {
+  color: #06b6d4;
+  display: flex;
 }
 
 .mwc-portfolio-sep {
-  color: rgba(255, 255, 255, 0.15);
+  width: 1px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.15);
 }
 
 .mwc-portfolio-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
 }
 .mwc-portfolio-grid--usecases {
   grid-template-columns: repeat(3, 1fr);
@@ -3546,19 +3629,25 @@ ${globalAnimStyles}
 }
 
 .mwc-portfolio-card-header {
+  margin-top: 32px;
   margin-bottom: auto;
 }
 
 .mwc-portfolio-card-icon {
+  position: absolute;
+  top: -24px;
+  left: 20px;
   width: 48px;
   height: 48px;
-  border-radius: 12px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 16px;
+  margin-bottom: 0;
   border: 1px solid transparent;
   transition: all 400ms ease;
+  z-index: 5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
 }
 
 .mwc-portfolio-card:hover .mwc-portfolio-card-icon {

@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Radio, Train, Factory, Globe, Mountain, Shield, X, ChevronRight, Check } from 'lucide-react';
 
@@ -168,7 +168,6 @@ export default function MWCShowcaseV2() {
   const [activePoint, setActivePoint] = useState<string | null>(null);
 
   // Map panning
-  const mapRef = useRef<HTMLDivElement>(null);
   const [mapPos, setMapPos] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
   const [startPos, setStartPos] = useState({ x: 0, y: 0 });

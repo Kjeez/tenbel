@@ -23,7 +23,7 @@ const contactInfo = [
   {
     icon: Mountain,
     label: 'Himalayan Innovation Centre',
-    val: '55, Pleasant Valley, Rajpur Road\nDehradun – 248009',
+    val: 'STPI, IT Park Dehradun\nPlot No. IT-01, IIE IT Park, Sahastradhara Road\nDehradun – 248013, Uttarakhand',
   },
 ];
 

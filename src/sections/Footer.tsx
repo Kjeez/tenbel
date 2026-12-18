@@ -47,6 +47,15 @@ export default function Footer() {
               </div>
             </div>
 
+            {/* STPI incubation */}
+            <div className="bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.12)] rounded-xl px-3.5 py-3 mb-4 max-w-[280px]">
+              <img src="/stpi-logo.svg" alt="Software Technology Parks of India (STPI)" className="block w-full h-auto mb-2.5" />
+              <div className="border-t border-[rgba(255,255,255,0.1)] pt-2">
+                <div className="text-[0.62rem] font-bold uppercase tracking-[0.1em] text-white">Incubated at STPI</div>
+                <div className="text-[0.6rem] text-[rgba(255,255,255,0.5)] leading-tight">Himalayan Innovation Centre, IT Park Dehradun</div>
+              </div>
+            </div>
+
             {/* LinkedIn */}
             <div className="flex items-center gap-3 mt-2">
               <a

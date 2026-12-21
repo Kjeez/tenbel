@@ -14,6 +14,7 @@ import Footer from '../sections/Footer';
 import RemoteConnectivity from '../sections/RemoteConnectivity';
 import BusinessContinuity from '../sections/BusinessContinuity';
 import InteractiveDemos from '../sections/InteractiveDemos';
+import DemoStudio from '../sections/DemoStudio';
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
       <Products />
       <Services />
       <InteractiveDemos />
+      <DemoStudio />
       <RemoteConnectivity />
       <BusinessContinuity />
       <Partners />
